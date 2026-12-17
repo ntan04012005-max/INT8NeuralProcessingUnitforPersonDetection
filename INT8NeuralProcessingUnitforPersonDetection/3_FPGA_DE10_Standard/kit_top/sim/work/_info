@@ -1,0 +1,550 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\kit_top\sim
+vact_dist
+Z1 DXx6 sv_std 3 std 0 22 F[19LRNL:5;XmIFh[XOPn1
+Z2 DXx4 work 10 npu_if_pkg 0 22 30M5gNkaYS[;Cz9:mAG6k3
+!i10b 1
+!s100 [o>NRTAA>lGlJa8QbheM71
+IQ1En;ha@]]oola2Am8X;11
+VWRFV1WDQP]<e2<J[9mP[e1
+!s105 act_dist_sv_unit
+S1
+Z3 dC:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\kit_top\sim
+w1790923897
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/act_dist.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/act_dist.sv
+L0 10
+Z4 OV;L;10.1d;51
+r1
+!s85 0
+31
+Z5 !s108 1795185689.240000
+Z6 !s107 C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/kit_top/tb_npu_avalon.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/kit_top/npu_avalon.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_top/npu_top.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/npu_datapath.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/ob_fifo.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/win_shift.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/epilogue.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/mac_core.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/act_dist.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/pe_array.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/col_adder_tree.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/sim_fast/mac_unit_beh.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/sim_fast/brentkung_adder_beh.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/npu_ctrl.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/layer_ctrl.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/addr_gen.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/pool_unit.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/writeback.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/loader.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/line_buffer.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/act_sram.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/ram_1r1w.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/npu_ctrl_pkg.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/common/npu_if_pkg.sv|
+Z7 !s90 -sv|-work|work|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/common/npu_if_pkg.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/npu_ctrl_pkg.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/ram_1r1w.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/act_sram.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/line_buffer.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/loader.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/writeback.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/pool_unit.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/addr_gen.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/layer_ctrl.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/npu_ctrl.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/sim_fast/brentkung_adder_beh.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/sim_fast/mac_unit_beh.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/col_adder_tree.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/pe_array.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/act_dist.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/mac_core.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/epilogue.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/win_shift.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/ob_fifo.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/npu_datapath.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_top/npu_top.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/kit_top/npu_avalon.sv|C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/kit_top/tb_npu_avalon.sv|
+!s101 -O0
+Z8 o-sv -work work -O0
+vact_sram
+R1
+Z9 DXx4 work 12 npu_ctrl_pkg 0 22 jRZj<Qb@7RicKaW`9b]d;0
+!i10b 1
+!s100 Z`[Q0PCh96?I6i]T78Bg12
+I@Q^li6KK0UEIgPeZ5nX^43
+VW^fIEEcB7PTNNS;efia8h0
+!s105 act_sram_sv_unit
+S1
+R3
+Z10 w1794573950
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/act_sram.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/act_sram.sv
+L0 8
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vaddr_gen
+R1
+R2
+R9
+!i10b 1
+!s100 4EGGPNM01U7HPY?l@7g7D1
+I3Qe2iCi9Hf4TB_XL5:P[;3
+V01IU_8:b0mS9ZW6MZ4PKS3
+!s105 addr_gen_sv_unit
+S1
+R3
+w1795181193
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/addr_gen.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/addr_gen.sv
+L0 22
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vbrentkung_adder
+R1
+!i10b 1
+!s100 ;oz6h6c4`X=4@LdJZAnE;0
+IEmAco;@OM0QlXa<mEMzYi3
+VPCoSWJZY5U0KB[7Sne<JD0
+!s105 brentkung_adder_beh_sv_unit
+S1
+R3
+w1794571132
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/sim_fast/brentkung_adder_beh.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/sim_fast/brentkung_adder_beh.sv
+L0 2
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vcol_adder_tree
+R1
+!i10b 1
+!s100 0N]^[TkGh2B<;Z?n^21?n0
+I1liGBKZRf^cKK;L3eXdkW0
+V_C1N55QFd<QVWnZzAT=8P3
+!s105 col_adder_tree_sv_unit
+S1
+R3
+w1790924110
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/col_adder_tree.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/col_adder_tree.sv
+L0 13
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vepilogue
+R1
+R2
+!i10b 1
+!s100 ?nf8gm4HgQgA<ZIc:mTOz2
+IikYgFPHzHz5]]WDDgg6^c0
+VGMo45MK@nTQ6G7;=o;]L71
+!s105 epilogue_sv_unit
+S1
+R3
+w1790926950
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/epilogue.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/epilogue.sv
+L0 29
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vlayer_ctrl
+R1
+R9
+!i10b 1
+!s100 ;jXP^zfOan<X5WG^Qc;ni0
+I6?W4KY`Vd?H:0WVY??d<U2
+V8YgFb@S^3amdS_2mK6LRc0
+!s105 layer_ctrl_sv_unit
+S1
+R3
+w1794574192
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/layer_ctrl.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/layer_ctrl.sv
+L0 13
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vline_buffer
+R1
+R9
+!i10b 1
+!s100 N;ck:SQ@j<G4dbZSEd[cT3
+Ii<QZ]ii0J4Q];SXdUK0Q20
+Veg8bBGRZ:B?HzH6nOLzMW2
+!s105 line_buffer_sv_unit
+S1
+R3
+R10
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/line_buffer.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/line_buffer.sv
+L0 9
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vloader
+R1
+R2
+R9
+!i10b 1
+!s100 jFIhoE:aa`Z`00V3ano2V1
+IZ^cVMU3m47UeCRYQe?YG_2
+VoJ^DfN[R^<b=7C4cb4=zC2
+!s105 loader_sv_unit
+S1
+R3
+w1794573981
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/loader.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/loader.sv
+L0 13
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vmac_core
+R1
+R2
+!i10b 1
+!s100 _mN:XQZUBjPUo1Y8N`Yg@1
+I7z;8WCG[G=BF>IWjW]>WF0
+V?P_a_<HcEL?LLoN7XcBnN1
+!s105 mac_core_sv_unit
+S1
+R3
+w1790927612
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/mac_core.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/mac_core.sv
+L0 35
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vmac_unit
+R1
+!i10b 1
+!s100 Rkk;;aRA0f4c0TiWed@5B0
+IXZn6VNJ><Idc`gKj<bnC>0
+VClB]BN^E51`XZ_lTQ@8W12
+!s105 mac_unit_beh_sv_unit
+S1
+R3
+w1794588064
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/sim_fast/mac_unit_beh.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/sim_fast/mac_unit_beh.sv
+L0 48
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vnpu_avalon
+R1
+!i10b 1
+!s100 R3W@A]Q0W[HS8HKG:99:l2
+IOP@<Z[UTacMZa`528Ua7f2
+VG9DB1n^I=:JUfOgG9g27g1
+!s105 npu_avalon_sv_unit
+S1
+R3
+w1795185628
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/kit_top/npu_avalon.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/kit_top/npu_avalon.sv
+L0 25
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vnpu_ctrl
+R1
+R2
+R9
+!i10b 1
+!s100 I6Q@>FjgkBWzijLj[cNJl1
+I7mJS<MTl;e9@dNXZ_mRIO3
+VfeJB22]dBMV_aPF><dP?:2
+!s105 npu_ctrl_sv_unit
+S1
+R3
+Z11 w1795185492
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/npu_ctrl.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/npu_ctrl.sv
+L0 20
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+Xnpu_ctrl_pkg
+R1
+!i10b 1
+!s100 NWmX[X_a?XP@2nHg<HPNf2
+IjRZj<Qb@7RicKaW`9b]d;0
+VjRZj<Qb@7RicKaW`9b]d;0
+S1
+R3
+w1795183695
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/npu_ctrl_pkg.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/npu_ctrl_pkg.sv
+L0 9
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vnpu_datapath
+R1
+R2
+!i10b 1
+!s100 lm4OeJVzKj88]G[2`c^?92
+I7>c0b2PoZ<Lo8PM>bzWhB2
+V5o4LMmYo2DjA4mBYS8JB<1
+!s105 npu_datapath_sv_unit
+S1
+R3
+w1794570292
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/npu_datapath.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/npu_datapath.sv
+L0 35
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+Xnpu_if_pkg
+R1
+!i10b 1
+!s100 F4e^3m>KzLb_0lXIV;iF^0
+I30M5gNkaYS[;Cz9:mAG6k3
+V30M5gNkaYS[;Cz9:mAG6k3
+S1
+R3
+w1790923034
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/common/npu_if_pkg.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/common/npu_if_pkg.sv
+L0 8
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vnpu_top
+R1
+R2
+!i10b 1
+!s100 ]d^0E7UL^5:Ae3fPWO>T:3
+IDg?YN308WlN84Z]UcBKAO2
+VXD_SXOddiaSzi`N`DIaC61
+!s105 npu_top_sv_unit
+S1
+R3
+R11
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_top/npu_top.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_top/npu_top.sv
+L0 9
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vob_fifo
+R1
+!i10b 1
+!s100 R6RhgEgmYkHomUmA=TBhT3
+IPbHSZl7Xia_IMMlE_EF>X0
+ViNfCdMg`NMCKoQ7G5Y]Hl3
+!s105 ob_fifo_sv_unit
+S1
+R3
+w1794572549
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/ob_fifo.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/ob_fifo.sv
+L0 15
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vpe_array
+R1
+R2
+!i10b 1
+!s100 ?cJIX0ZdV:akzh[k4>?402
+Ic[Z?AIK`?mbX?Oh]Nei3Q1
+V:6O21_meUjmec`Enl5:9B3
+!s105 pe_array_sv_unit
+S1
+R3
+w1790927591
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/pe_array.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/pe_array.sv
+L0 21
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vpool_unit
+R1
+R9
+!i10b 1
+!s100 EhM:m=Q341JdK>IP=0k<50
+ILL^4fgn<Bb8FbJAPXUma53
+V>@;SMbMWT;A0YVK>LE;m[3
+!s105 pool_unit_sv_unit
+S1
+R3
+w1795179744
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/pool_unit.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/pool_unit.sv
+L0 20
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vram_1r1w
+R1
+!i10b 1
+!s100 ;C[92O=V@=K8LjRl7fA^`0
+IS:B^`I6iJ^e3V;3>NSZi82
+VRY6z?2KKKk]IXbLfHlh4_0
+!s105 ram_1r1w_sv_unit
+S1
+R3
+w1795103740
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/ram_1r1w.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/ram_1r1w.sv
+L0 15
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vtb_npu_avalon
+R1
+!i10b 1
+!s100 _gbiiEW?>Pz;?02kT`KOW3
+IJD1Kd?fN]Oa_=lI3D0ibn3
+Vl3CmBJJnje>[E_WHA>KZ20
+!s105 tb_npu_avalon_sv_unit
+S1
+R3
+w1795185675
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/kit_top/tb_npu_avalon.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/kit_top/tb_npu_avalon.sv
+L0 9
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vwin_shift
+R1
+R2
+!i10b 1
+!s100 CCd<J>E]aQ0KI6^E67jDK3
+I`^fNkbkCzhzZ9`d<jl``F3
+VFU:8bcDa;cYGkVmonE=8h1
+!s105 win_shift_sv_unit
+S1
+R3
+w1790927405
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/win_shift.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/win_shift.sv
+L0 25
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8
+vwriteback
+R1
+R2
+R9
+!i10b 1
+!s100 BcBn7`>`[AzR6XjMdMI7j0
+IKe`VOjDlSY5;N:WYlTC:l1
+Vcz0`zf5_CTokRjJY_HSTI2
+!s105 writeback_sv_unit
+S1
+R3
+w1794575801
+8C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/writeback.sv
+FC:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/writeback.sv
+L0 17
+R4
+r1
+!s85 0
+31
+R5
+R6
+R7
+!s101 -O0
+R8

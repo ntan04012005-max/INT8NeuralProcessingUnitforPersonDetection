@@ -1,0 +1,54 @@
+# Buoc 1 -- tong hop thu loi NPU (A + B, bo nhan Booth THAT) cho DE10-Standard
+set_global_assignment -name FAMILY "Cyclone V"
+set_global_assignment -name DEVICE 5CSXFC6D6F31C6
+set_global_assignment -name TOP_LEVEL_ENTITY npu_top
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files
+set_global_assignment -name SDC_FILE npu_top_synth.sdc
+# dung khoi nho altsyncram (M10K) trong ram_1r1w.sv
+set_global_assignment -name VERILOG_MACRO "NPU_FPGA=1"
+# thu tu: package truoc
+set_global_assignment -name SYSTEMVERILOG_FILE ../../common/npu_if_pkg.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/npu_ctrl_pkg.sv
+# A -- MAC-array (bo nhan that)
+set_global_assignment -name VERILOG_FILE "../../MAC-array/Booth_Encoder.v"
+set_global_assignment -name VERILOG_FILE "../../MAC-array/Partial_Products.v"
+set_global_assignment -name VERILOG_FILE "../../MAC-array/Partial_Products_Adder.v"
+# [BAN KIT, nguoi dung chon 2026-11-20] bo cong dung chuoi nho (carry chain) cua FPGA thay Brent-Kung dung bang cong
+# (ket qua giong tung bit; Brent-Kung lam tran chip 111 % ALM). Booth encoder / partial products giu nguyen.
+set_global_assignment -name SYSTEMVERILOG_FILE ../../sim_fast/brentkung_adder_beh.sv
+set_global_assignment -name SYSTEMVERILOG_FILE "../../MAC-array/mac_unit.sv"
+set_global_assignment -name SYSTEMVERILOG_FILE "../../MAC-array/col_adder_tree.sv"
+set_global_assignment -name SYSTEMVERILOG_FILE "../../MAC-array/pe_array.sv"
+set_global_assignment -name SYSTEMVERILOG_FILE "../../MAC-array/act_dist.sv"
+set_global_assignment -name SYSTEMVERILOG_FILE "../../MAC-array/mac_core.sv"
+set_global_assignment -name SYSTEMVERILOG_FILE "../../MAC-array/epilogue.sv"
+set_global_assignment -name SYSTEMVERILOG_FILE "../../MAC-array/win_shift.sv"
+set_global_assignment -name SYSTEMVERILOG_FILE "../../MAC-array/ob_fifo.sv"
+set_global_assignment -name SYSTEMVERILOG_FILE "../../MAC-array/npu_datapath.sv"
+# B -- npu_ctrl_ref
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/ram_1r1w.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/act_sram.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/line_buffer.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/loader.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/writeback.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/pool_unit.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/addr_gen.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/layer_ctrl.sv
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_ctrl_ref/npu_ctrl.sv
+# top
+set_global_assignment -name SYSTEMVERILOG_FILE ../../npu_top/npu_top.sv
+set_global_assignment -name NUM_PARALLEL_PROCESSORS ALL
+# moi chan (tru i_clk) la virtual pin: chua gan chan kit o buoc nay
+set_instance_assignment -name VIRTUAL_PIN ON -to i_reset
+set_instance_assignment -name VIRTUAL_PIN ON -to i_host*
+set_instance_assignment -name VIRTUAL_PIN ON -to o_host*
+set_instance_assignment -name VIRTUAL_PIN ON -to i_start
+set_instance_assignment -name VIRTUAL_PIN ON -to i_n_layers*
+set_instance_assignment -name VIRTUAL_PIN ON -to o_done
+set_instance_assignment -name VIRTUAL_PIN ON -to o_busy
+set_instance_assignment -name VIRTUAL_PIN ON -to o_layer*
+set_instance_assignment -name VIRTUAL_PIN ON -to o_pf_*
+# thanh ghi dich nho: de o logic, khong ton M10K
+set_global_assignment -name AUTO_SHIFT_REGISTER_RECOGNITION OFF
+
+set_global_assignment -name LAST_QUARTUS_VERSION "25.1std.0 Lite Edition"

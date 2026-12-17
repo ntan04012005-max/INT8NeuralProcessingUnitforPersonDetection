@@ -1,0 +1,19 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\results\logs\11_tb_writeback.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\v11.wlf} tb_writeback 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.npu_ctrl_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.npu_if_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.tb_writeback
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.writeback
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.act_sram
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.ram_1r1w
+# run -all 
+#   ca 1: conv1_like_48x48x8 xong
+#   ca 2: odd_3x5x8 xong
+#   ca 3: fc_1x1x2 xong
+#   ca 4: two_tiles_6x6x32 xong
+#   ca 5: three_tiles_3x3x48 xong
+#   ca 6: sixteen_tiles_3x3x256 xong
+# tb_writeback: 6 ca, 2563 vector ghi, 1404 tu SRAM da kiem
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/tb_writeback.sv(85)
+#    Time: 105820 ns  Iteration: 1  Instance: /tb_writeback

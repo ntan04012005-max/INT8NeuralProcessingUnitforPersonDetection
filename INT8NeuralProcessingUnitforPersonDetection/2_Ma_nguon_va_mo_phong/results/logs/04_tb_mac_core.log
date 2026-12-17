@@ -1,0 +1,25 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\results\logs\04_tb_mac_core.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_fast} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\v4.wlf} tb_mac_core 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_fast.npu_if_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_fast.tb_mac_core
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_fast.mac_core
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_fast.act_dist
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_fast.pe_array
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_fast.mac_unit
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_fast.col_adder_tree
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_fast.brentkung_adder
+# run -all 
+# Doc vector: pe_array_reference/vectors/mac_core_vectors.txt
+#   ca 0: conv1_like_K27_M8_s2_zp-128
+#   ca 1: dw_C10_zp-128
+#   ca 2: pw_K40_M20
+#   ca 3: dw_C37_s2
+#   ca 4: pw_K256_KTmax
+#   ca 5: dw5x5_25taps_2Ktiles
+#   ca 6: conv_50pct_zero_act
+#   ca 7: fc_256_to_2
+#   ca 8: extreme_all_minus128
+# tb_mac_core PIPE_MUL=1 ZERO_GATE=1 BYPASS=0: 9 ca, 465 beat, 465 beat da so
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/MAC-array/tb_mac_core.sv(254)
+#    Time: 28450 ns  Iteration: 1  Instance: /tb_mac_core

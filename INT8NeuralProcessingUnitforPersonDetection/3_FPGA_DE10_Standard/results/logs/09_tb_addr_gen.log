@@ -1,0 +1,26 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\results\logs\09_tb_addr_gen.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\v9.wlf} tb_addr_gen 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.npu_ctrl_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.npu_if_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.tb_addr_gen
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.act_sram
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.ram_1r1w
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.line_buffer
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.addr_gen
+# run -all 
+#   vww_conv1_96x96x3_s2             4608 beat    18746 chu ky  (4.07 chu ky/beat)
+#   syn_conv_9x9x3_s2_ct1_zp3          50 beat      200 chu ky  (4.00 chu ky/beat)
+#   syn_conv_4x4x28_k252              256 beat      431 chu ky  (1.68 chu ky/beat)
+#   vww_pw1_48x48x8                  2304 beat    10245 chu ky  (4.45 chu ky/beat)
+#   vww_pw5_12x12x64_ct2              576 beat     1248 chu ky  (2.17 chu ky/beat)
+#   vww_pw13_3x3x256_ct15             144 beat      251 chu ky  (1.74 chu ky/beat)
+#   vww_fc_1x1x256                     16 beat       35 chu ky  (2.19 chu ky/beat)
+#   vww_dw1_48x48x8_s1               2304 beat     9294 chu ky  (4.03 chu ky/beat)
+#   vww_dw2_48x48x16_s2               576 beat     4998 chu ky  (8.68 chu ky/beat)
+#   vww_dw3_24x24x32_s1_ct1           576 beat     3243 chu ky  (5.63 chu ky/beat)
+#   vww_dw12_6x6x128_s2_ct7             9 beat      348 chu ky  (38.67 chu ky/beat)
+#   vww_dw13_3x3x256_s1_ct15            9 beat      194 chu ky  (21.56 chu ky/beat)
+# tb_addr_gen: 12 ca, 11428 beat, 11428 beat da so
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/tb_addr_gen.sv(177)
+#    Time: 666360 ns  Iteration: 1  Instance: /tb_addr_gen

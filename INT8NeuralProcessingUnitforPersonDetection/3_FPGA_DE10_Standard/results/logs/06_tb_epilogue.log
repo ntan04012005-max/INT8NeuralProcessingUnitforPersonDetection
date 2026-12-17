@@ -1,0 +1,11 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\results\logs\06_tb_epilogue.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\v6.wlf} tb_epilogue 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.npu_if_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.tb_epilogue
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.epilogue
+# run -all 
+# Doc vector: epilogue_vectors.txt
+# tb_epilogue: 3932 khoi tham so, 62549 vector, 752090 lan da so, 26625 chu ky bi backpressure
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/tb_epilogue.sv(216)
+#    Time: 1921510 ns  Iteration: 1  Instance: /tb_epilogue

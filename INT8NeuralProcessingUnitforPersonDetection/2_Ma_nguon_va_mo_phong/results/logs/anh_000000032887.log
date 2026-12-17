@@ -1,0 +1,98 @@
+Reading D:/altera/modelsim_ase/tcl/vsim/pref.tcl 
+
+# 10.1d
+
+# vsim -do {run -all; quit -f} -lib C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast -c tb_npu_top 
+# Loading sv_std.std
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.npu_if_pkg
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.tb_npu_top
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.npu_top
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.npu_ctrl_pkg
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.npu_ctrl
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.layer_ctrl
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.act_sram
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.ram_1r1w
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.line_buffer
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.addr_gen
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.loader
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.writeback
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.pool_unit
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.npu_datapath
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.win_shift
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.mac_core
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.act_dist
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.pe_array
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.epilogue
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.ob_fifo
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.mac_unit
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.col_adder_tree
+# Loading C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/sim_work/work_fast.brentkung_adder
+# run -all 
+# Da nap 70593 tu 32 bit qua cong host, 29 lop, 231810 byte ket qua mong doi
+#   [chu ky 70600] bat dau lop 0 (conv1)
+#   [chu ky 87827] bat dau lop 1 (dw1)
+#   [chu ky 96181] bat dau lop 2 (pw1)
+#   [chu ky 105447] bat dau lop 3 (dw2)
+#   [chu ky 110249] bat dau lop 4 (pw2)
+#   [chu ky 114951] bat dau lop 5 (dw3)
+#   [chu ky 121045] bat dau lop 6 (pw3)
+#   [chu ky 126931] bat dau lop 7 (dw4)
+#   [chu ky 130625] bat dau lop 8 (pw4)
+#   [chu ky 133751] bat dau lop 9 (dw5)
+#   [chu ky 138205] bat dau lop 10 (pw5)
+#   [chu ky 142611] bat dau lop 11 (dw6)
+#   [chu ky 145817] bat dau lop 12 (pw6)
+#   [chu ky 148575] bat dau lop 13 (dw7)
+#   [chu ky 152341] bat dau lop 14 (pw7)
+#   [chu ky 156763] bat dau lop 15 (dw8)
+#   [chu ky 160529] bat dau lop 16 (pw8)
+#   [chu ky 164951] bat dau lop 17 (dw9)
+#   [chu ky 168717] bat dau lop 18 (pw9)
+#   [chu ky 173139] bat dau lop 19 (dw10)
+#   [chu ky 176905] bat dau lop 20 (pw10)
+#   [chu ky 181327] bat dau lop 21 (dw11)
+#   [chu ky 185093] bat dau lop 22 (pw11)
+#   [chu ky 189515] bat dau lop 23 (dw12)
+#   [chu ky 192609] bat dau lop 24 (pw12)
+#   [chu ky 196695] bat dau lop 25 (dw13)
+#   [chu ky 200381] bat dau lop 26 (pw13)
+#   [chu ky 207667] bat dau lop 27 (avgpool)
+#   [chu ky 207849] bat dau lop 28 (fc)
+# 
+#   #   lop          byte   chu ky   lech
+#   0   conv1       18432    17227      0
+#   1   dw1         18432     8354      0
+#   2   pw1         36864     9266      0
+#   3   dw2          9216     4802      0
+#   4   pw2         18432     4702      0
+#   5   dw3         18432     6094      0
+#   6   pw3         18432     5886      0
+#   7   dw4          4608     3694      0
+#   8   pw4          9216     3126      0
+#   9   dw5          9216     4454      0
+#   10  pw5          9216     4406      0
+#   11  dw6          2304     3206      0
+#   12  pw6          4608     2758      0
+#   13  dw7          4608     3766      0
+#   14  pw7          4608     4422      0
+#   15  dw8          4608     3766      0
+#   16  pw8          4608     4422      0
+#   17  dw9          4608     3766      0
+#   18  pw9          4608     4422      0
+#   19  dw10         4608     3766      0
+#   20  pw10         4608     4422      0
+#   21  dw11         4608     3766      0
+#   22  pw11         4608     4422      0
+#   23  dw12         1152     3094      0
+#   24  pw12         2304     4086      0
+#   25  dw13         2304     3686      0
+#   26  pw13         2304     7286      0
+#   27  avgpool       256      182      0
+#   28  fc              2      309      0
+# 
+# Toan mang: 137558 chu ky (2.75 ms o 50 MHz)
+# Bo dem A: 36664 beat, 7487786 PE nhan, 0 chu ky A cho B (stall), 5050699 PE di duong tat
+# Logit FC: RTL (-97, 95)   TFLite (-97, 95)   ->       CO NGUOI
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/npu_top/tb_npu_top.sv(162)
+#    Time: 2081590 ns  Iteration: 1  Instance: /tb_npu_top

@@ -1,0 +1,55 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\results\logs\08_tb_npu_datapath.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\v8.wlf} tb_npu_datapath 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.npu_if_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.tb_npu_datapath
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.npu_datapath
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.win_shift
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.mac_core
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.act_dist
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.pe_array
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.epilogue
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.ob_fifo
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.mac_unit
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.col_adder_tree
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.brentkung_adder
+# run -all 
+# Doc vector: npu_datapath_vectors.txt  (BYPASS=1 ZERO_GATE=1 OB_DEPTH=16 BP_PCT=30 GAP_PCT=10)
+#   ca                                      beat  chu ky   util  bypass   stall
+#   syn_conv_9x9x3_to20_s2_zp3               100     226  52.7%   48.5%       0
+#   syn_conv_4x4x28_to16_k3                  256     570  98.4%   79.3%       0
+#   syn_pw_5x5x256_to33_s1                  1200    2181  68.8%   70.2%       0
+#   syn_dw_7x7x37_s2_zp-128                   48     194  43.4%   79.0%       0
+#   syn_dw_6x5x20_s1_zp5                      60     178  35.2%   46.0%       1
+#   syn_pw_3x3x16_to16_zp0                     9      56 100.0%   88.4%       0
+#   vww_00_conv1_96x96x3_to_8               4608    5159  42.2%    1.7%       0
+#   vww_01_dw1_48x48x8_to_8                 2304    3360  28.1%   34.7%     757
+#   vww_02_pw1_48x48x8_to_16                2304    3340  50.0%   40.8%     748
+#   vww_03_dw2_48x48x16_to_16                576     875  56.3%   32.4%     176
+#   vww_04_pw2_24x24x16_to_32               1152    1716 100.0%   28.2%     312
+#   vww_05_dw3_24x24x32_to_32               1152    1685  56.3%   30.6%     300
+#   vww_06_pw3_24x24x32_to_32               2304    2672 100.0%   47.7%       0
+#   vww_07_dw4_24x24x32_to_32                288     505  56.3%   44.1%      67
+#   vww_08_pw4_12x12x32_to_64               1152    1522 100.0%   40.0%       0
+#   vww_09_dw5_12x12x64_to_64                576     992  56.3%   50.5%     133
+#   vww_10_pw5_12x12x64_to_64               2304    2911 100.0%   62.2%       0
+#   vww_11_dw6_12x12x64_to_64                144     382  56.3%   49.2%       6
+#   vww_12_pw6_6x6x64_to_128                1152    1993 100.0%   63.2%       0
+#   vww_13_dw7_6x6x128_to_128                288     745  56.3%   58.9%      19
+#   vww_14_pw7_6x6x128_to_128               2304    3814 100.0%   83.5%       0
+#   vww_15_dw8_6x6x128_to_128                288     766  56.3%   72.3%       7
+#   vww_16_pw8_6x6x128_to_128               2304    3772 100.0%   97.0%       0
+#   vww_17_dw9_6x6x128_to_128                288     749  56.3%   83.3%       5
+#   vww_18_pw9_6x6x128_to_128               2304    3805 100.0%   98.7%       0
+#   vww_19_dw10_6x6x128_to_128               288     751  56.3%   86.2%       3
+#   vww_20_pw10_6x6x128_to_128              2304    3786 100.0%   99.1%       0
+#   vww_21_dw11_6x6x128_to_128               288     744  56.3%   78.4%      10
+#   vww_22_pw11_6x6x128_to_128              2304    3791 100.0%   98.6%       0
+#   vww_23_dw12_6x6x128_to_128                72     438  56.3%   66.6%       0
+#   vww_24_pw12_3x3x128_to_256              1152    3744 100.0%   98.4%       0
+#   vww_25_dw13_3x3x256_to_256               144     863  56.3%   84.8%       0
+#   vww_26_pw13_3x3x256_to_256              2304    7061 100.0%   99.3%       0
+#   vww_29_fc_1x1x256_to_2                    16     303  12.5%   94.1%       0
+# tb_npu_datapath: 34 ca, 17035 ket qua da so, 65689 chu ky
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/tb_npu_datapath.sv(340)
+#    Time: 656920 ns  Iteration: 1  Instance: /tb_npu_datapath

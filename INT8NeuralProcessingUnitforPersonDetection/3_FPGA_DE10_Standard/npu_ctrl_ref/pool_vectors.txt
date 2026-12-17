@@ -1,0 +1,244 @@
+C vww_avgpool_3x3x256
+D 000000080004001fe0000020100030300ff 0
+M 100 80 4e 80 49 fe 80 35 27 12 23 e9 dc 7f 80 80 73
+M 101 06 90 80 80 80 80 df 7d 80 93 b9 80 80 80 80 0d
+M 102 65 fd 4c 80 df ae 80 87 4f 80 24 5a c3 80 a8 e3
+M 103 a6 44 80 80 f2 80 a5 47 80 80 ea c4 73 b7 b3 80
+M 104 ca 80 2c 80 80 59 80 fc 80 78 80 49 80 80 b6 5f
+M 105 80 2b 80 80 e3 ab 75 8e 04 74 80 80 b9 81 1c 05
+M 106 3d 01 80 33 80 d1 08 36 80 f0 58 80 e2 80 62 7b
+M 107 30 56 80 80 99 80 b6 b0 7f 3d 80 c4 a8 42 fd 30
+M 108 80 46 d4 28 80 80 80 1a 71 15 80 80 41 87 e3 65
+M 109 14 55 91 1b 80 e0 93 8b bb 80 4e 09 73 61 37 de
+M 10a 80 ea 6d 3d aa 1f 80 80 4c 05 80 af 68 c0 5d 9d
+M 10b 3d 0e 80 01 01 80 51 66 b6 6b 17 00 d1 f7 60 e0
+M 10c 3d 2a b0 25 80 e7 80 80 e0 d5 57 52 80 ff 80 d9
+M 10d 94 d3 80 6d 2f 80 80 bc 60 cf 65 2b 49 80 83 2d
+M 10e b7 c8 fe 79 5f 83 46 0b 80 80 80 80 80 49 80 66
+M 10f 2c af cb 02 ba bd ae b0 80 80 f1 1e 05 80 2f 53
+M 110 b3 80 60 80 32 80 af 80 8f ca c7 d6 55 eb 80 f9
+M 111 67 50 c7 80 80 2a 86 80 90 3c 80 24 61 96 ee 66
+M 112 d9 80 80 80 9f 74 80 6b a8 80 cb 0c c3 0d c5 97
+M 113 80 80 59 2b 25 80 2f cc 0c 40 43 14 17 80 80 31
+M 114 80 7d a7 45 60 80 d6 f4 36 80 8c 46 80 64 04 d9
+M 115 80 7c a4 80 fa 80 b4 c3 5f 61 26 57 80 2f 02 5c
+M 116 80 80 07 80 25 ea 61 80 ec 81 95 80 80 5f 80 0b
+M 117 cd 66 38 0e 65 13 09 a6 7c 80 d8 52 d9 80 80 80
+M 118 81 c0 80 75 80 80 26 03 75 3d 80 24 56 32 80 80
+M 119 80 9a 80 80 52 1b 80 80 74 80 9e e8 80 8e 32 a9
+M 11a e6 0e 58 80 b4 29 ec 85 4c 80 74 89 54 2f ab 3d
+M 11b 26 2f 12 80 80 9a 80 61 b0 80 fe 20 bb 3f dd 80
+M 11c 80 a5 80 18 76 58 80 eb 80 80 7a 21 80 de 49 f6
+M 11d eb 10 4c 1c 4e 80 35 6e 6c a9 5f f6 9d 72 80 7f
+M 11e 86 ca 80 4f 80 f3 93 1a e9 77 8c 02 43 80 80 a4
+M 11f 80 5f f5 c0 80 80 7a 80 99 2f 8c 80 12 80 63 d1
+M 120 37 d8 cc 73 80 80 4e 58 80 80 14 03 80 40 90 d8
+M 121 05 87 5c bc 80 ff 56 80 80 1f 80 fb e8 80 2f b7
+M 122 1f b1 88 57 80 80 f8 80 e6 3d fc 88 f9 46 97 f0
+M 123 57 2e 1a d6 9a de d9 4f 54 80 80 98 80 d8 f3 d8
+M 124 67 11 80 53 5b d2 56 c9 bf bf 80 80 80 2c 66 80
+M 125 80 89 d4 80 48 e9 0c 80 80 80 02 bc 6c 80 91 22
+M 126 92 ff 80 c4 c8 45 1e 80 26 80 e6 1b ee 67 80 80
+M 127 8c b2 80 d8 81 4f 1f a7 31 80 54 09 8b 40 86 00
+M 128 80 00 80 7f 91 97 61 0a 71 ae 80 18 57 27 11 c0
+M 129 fe 07 a8 80 80 98 2d 21 6a 34 80 7c 91 80 80 d2
+M 12a 80 21 8b 80 80 75 f1 e6 10 0f e1 80 f3 ab d0 65
+M 12b 80 80 62 e0 59 8a 80 08 64 a6 ff e7 ad 20 80 80
+M 12c 4b 80 30 a0 b9 a4 b6 80 fd 60 80 30 aa 1f b9 c7
+M 12d 80 d1 80 37 08 80 17 c7 79 ae 80 df 45 1f d0 d0
+M 12e de 58 2c ae 55 19 4d c7 c8 6b 80 8a 80 80 c6 02
+M 12f bd 5f 80 f4 fe c6 80 8c 80 b1 94 80 2f 82 80 a1
+M 130 80 18 f7 80 ea 80 80 f2 3f 10 a0 49 4d 11 71 5b
+M 131 80 36 4b 1e 80 a0 db f3 80 28 aa d7 fd 14 88 80
+M 132 57 b2 83 80 80 80 f5 a2 d2 de 90 80 c5 41 80 5a
+M 133 80 62 bf 80 7d 80 80 80 80 80 8d f2 7f 80 25 bc
+M 134 52 4a 80 0e 3a 64 80 40 91 20 19 65 1f 2f 08 80
+M 135 fd 2c b7 80 07 4c 0f dd c5 3a 21 80 80 b5 80 80
+M 136 e8 9a 7c c9 eb 80 73 28 05 28 80 80 80 80 80 5f
+M 137 80 85 26 e2 7b 80 80 16 35 80 dc 80 19 80 9d 3b
+M 138 dc 80 80 80 49 ef 5d 80 0d 79 20 80 5b 80 d3 80
+M 139 b1 29 ef 80 ab 80 8b 22 18 80 80 13 8d 80 4f 80
+M 13a 80 1e a3 80 73 80 d3 80 80 80 d1 7c 14 2f 80 0e
+M 13b 0f 63 c3 d2 ff e0 4e a5 1e cf ae 80 41 60 80 95
+M 13c 80 32 02 e4 48 80 e2 11 3d 66 e7 ab 80 80 9c 59
+M 13d c2 17 80 fc 88 b7 9b 80 d3 ed d7 b7 0b 48 31 5b
+M 13e 80 3e 39 be 14 5f 1e 80 22 21 d8 3f 50 80 f1 54
+M 13f 71 a4 80 f4 82 6d 6d 80 43 04 d5 ad 69 5d a8 bc
+M 140 80 88 80 04 3b 80 13 22 d5 8f 16 80 20 23 80 c1
+M 141 31 0e 6d 80 80 88 51 dc 80 c5 e0 65 02 ae ab 80
+M 142 12 c3 80 b4 80 80 a8 7c d6 da 80 80 48 80 7d 80
+M 143 45 3e fa 80 53 be 26 80 24 80 e9 80 80 43 b1 e8
+M 144 80 f6 80 fd 84 80 44 9b e4 74 80 80 62 df 80 5b
+M 145 80 80 aa 80 9d b4 80 36 8e 8b f4 01 4c b7 80 80
+M 146 8e 80 43 80 61 2b 6d 39 7b a8 d2 d4 2a 1e 19 80
+M 147 0b aa 31 75 28 80 cf 64 80 63 80 3f 82 58 41 da
+M 148 80 80 80 62 3a 19 74 72 39 80 87 80 80 f0 80 dd
+M 149 5d 80 80 80 80 78 90 dc 28 80 32 80 3a f2 36 e0
+M 14a 80 80 a4 80 80 80 46 80 a5 9b 42 80 80 80 1a 80
+M 14b 80 9c 34 ee d8 80 80 80 83 c6 b4 4b 80 26 bf 90
+M 14c 80 80 e7 e4 cc d0 57 ca 0a b1 80 68 71 80 9a 80
+M 14d 4d 4e e5 db 7b 45 fa f9 51 b6 a3 80 cc a4 80 8c
+M 14e 80 80 45 c2 05 9f 30 b6 d4 4b b3 3c b3 f4 4e eb
+M 14f 2e b4 80 11 be 08 80 80 80 80 19 0e e1 f0 25 b2
+M 150 64 c0 55 0b 6c bb 12 80 80 c8 9a cf 93 11 80 dd
+M 151 3b 20 80 b9 be 80 c3 ad 80 80 45 80 7d 80 ae 5d
+M 152 c4 83 18 10 0b 80 80 80 31 ab 39 80 80 d5 8e 78
+M 153 de 1f f3 08 80 80 80 80 80 4b 80 80 97 4e 80 ee
+M 154 80 36 80 80 d1 02 6f f1 80 80 80 fa 80 2a a8 70
+M 155 80 80 51 a5 56 24 80 80 84 9b c3 6d 29 f9 1e 80
+M 156 f7 80 d4 ca ba 59 80 80 bc 71 89 51 80 80 80 a1
+M 157 80 80 8f 74 26 80 a8 38 1a fc 94 d0 c0 dc 7e 6e
+M 158 4d 03 ab 80 80 80 a4 45 2e 23 7d 80 5e 80 34 06
+M 159 80 80 80 7e ba 45 bd 80 2e 64 80 2b 80 cc 1b 80
+M 15a 80 80 4b 80 61 80 ce ec 14 01 56 1a af 6f 12 26
+M 15b 80 0a 80 90 80 ee 00 98 88 80 e2 00 80 80 dc 80
+M 15c 94 f2 f7 52 92 a3 8d 80 80 80 36 ce 80 80 80 f5
+M 15d 80 b1 80 01 9d 80 80 80 80 80 ca 80 71 80 5c 59
+M 15e 80 61 80 80 4e 80 80 16 ae d9 bb cc a5 85 cd e9
+M 15f c1 80 80 80 80 e4 1e 23 04 f3 56 c3 9f 80 b8 68
+M 160 78 02 80 80 06 cf f1 8a a1 37 80 98 80 80 4b 54
+M 161 a0 59 00 80 80 ef 3e 9a 80 b6 80 65 80 41 60 80
+M 162 80 ec ae 32 15 80 f1 13 f0 80 80 4a 33 89 20 80
+M 163 15 f8 a6 e7 0b be d5 d7 cb 80 15 80 b9 bc 47 73
+M 164 78 80 55 cd 4a fb f6 43 80 80 80 2f ba b8 58 ba
+M 165 1a 80 09 82 80 76 71 80 80 d1 80 6b 80 80 80 fd
+M 166 80 09 1a 32 80 fb e2 7f c9 a1 07 80 2b 65 82 7f
+M 167 5f 80 84 ab 80 80 9e 80 40 5a d6 fa ab 80 d6 d4
+M 168 c5 15 cd 80 80 8f b9 80 80 29 80 df 80 98 1c 4f
+M 169 80 93 80 80 8e f5 a2 80 12 f9 2d 80 c5 bb 4a 27
+M 16a b3 e3 d4 8c 36 6c 55 cc 27 95 4c 80 32 74 10 c6
+M 16b dd 80 80 80 4b f5 43 80 03 c4 32 80 de c3 8f 2a
+M 16c 40 ee 80 80 ef da 95 49 60 13 cb f6 2f ee 80 1f
+M 16d 2d cd 73 80 f8 16 80 80 41 27 fa 80 83 4f e7 80
+M 16e 84 80 2c ef b5 c3 6a 02 d4 99 7b 3d 61 f0 36 a1
+M 16f 5d 7f 11 80 bb 87 9e 80 8c 5e 80 64 80 c8 6a 80
+M 170 84 93 07 41 5c 80 73 c0 e1 cc 80 80 80 87 2a 18
+M 171 80 97 c2 80 80 db 11 99 80 80 9f 80 20 80 80 b5
+M 172 f8 80 a5 5d 80 3e 6b 69 80 4c c6 80 80 80 b7 e7
+M 173 4c 80 80 e3 bd c6 0f cb 9b 6c a8 80 80 69 7f 80
+M 174 80 80 e7 80 80 af 5e 9d ba e5 f7 c1 2d 80 1d 0c
+M 175 52 66 20 05 26 dd 80 c4 80 88 0f fd f9 3b c0 b0
+M 176 99 fe cc 2d 80 80 05 36 6b fb 3f bb 53 fb 8f 40
+M 177 f9 80 80 a6 56 ba 0d 5e 76 80 d2 80 80 1f 10 21
+M 178 80 4c ff 98 80 80 b1 82 80 80 90 12 80 2b fd 87
+M 179 e8 80 80 80 47 c3 63 80 5b b1 0e d4 02 80 a8 05
+M 17a a3 96 cc 80 bd 80 c3 48 96 4b 80 80 59 49 80 80
+M 17b df 83 b1 08 5a 07 74 50 14 80 80 38 80 07 9b d7
+M 17c 54 41 6a 80 82 4c 80 1a d7 a9 35 f9 b4 80 80 7c
+M 17d 44 5a 92 cb 80 b1 4c 13 64 b0 80 2c 61 4d 7a 34
+M 17e 2e a6 1c 82 95 5d 67 80 ec 80 dd cf f9 df 80 7b
+M 17f 55 0a f1 42 5d 80 c5 0e 61 f2 e2 4c 89 80 bb 6a
+M 180 54 b4 80 80 e8 80 2a 80 de 80 80 02 95 67 03 86
+M 181 b1 42 52 80 80 80 80 30 f5 dd 80 80 37 b7 21 84
+M 182 80 42 e9 80 b7 17 c9 0e 80 80 f8 51 80 81 24 2d
+M 183 11 80 df 74 9a d2 6c 2e 80 80 b2 0a 80 ff 3d 80
+M 184 e4 80 77 80 80 83 8d 81 d1 d1 80 f6 23 5b d7 44
+M 185 1c b8 a0 56 b3 23 40 10 80 80 99 80 80 80 8e 80
+M 186 fe 69 80 a0 80 94 6c 6d 4a fb 7e 77 56 e5 6d d3
+M 187 f8 80 aa 3b 19 80 8c 80 7d 3d 06 80 80 f3 80 50
+M 188 58 80 80 4c 48 e8 a7 65 92 fc 6a 88 80 80 1c 80
+M 189 e9 cc c9 80 2f 05 f7 8a 80 15 80 b0 c5 31 80 20
+M 18a b9 36 80 57 a1 80 27 80 aa 80 00 71 b9 24 dc 32
+M 18b 80 80 dd 80 80 17 80 a9 a6 69 59 99 0e 80 80 84
+M 18c b7 81 6d 80 80 80 80 80 8c 18 7f cb 80 fd 01 36
+M 18d fe dc f7 5b 67 6b 80 80 7e 80 20 7b 5d 47 e9 80
+M 18e 93 80 44 80 80 80 80 d3 03 80 15 6c 80 6d 80 80
+M 18f 01 80 ce 45 cf 80 a8 04 ed 8a 2b 6d 80 40 d7 67
+X 200 ffff e7 d0 d5 e5 0f 8f 0b d1 c9 d1 bb d3 e1 ee d5 05
+X 201 ffff e9 00 fe 9f 87 bc f1 d1 8f d3 af dc 03 b4 d5 ce
+X 202 ffff f2 c2 be da b4 c6 ce f5 da c5 d4 d6 ce c6 d6 ec
+X 203 ffff f4 f6 d9 dd ef a9 e7 db c5 c6 c9 b7 d1 eb f2 d7
+X 204 ffff e0 e4 d6 d4 e6 dc f9 e1 b8 e4 a0 fb d7 fc f5 01
+X 205 ffff c8 e3 d4 ab f1 f7 f1 bf b1 d7 da ef d7 c2 bc cc
+X 206 ffff c2 d6 e4 d6 c6 e6 23 06 08 dd f0 d4 ec f6 c6 03
+X 207 ffff e0 bc c1 f9 06 ae c8 e5 3e e9 cf da ad ec dd 0d
+X 208 ffff c1 e1 a5 fd c3 ad f3 f9 0a f9 ca bf f6 c9 e9 d2
+X 209 ffff d4 c7 9b ad ce f3 c9 b0 1b d1 d1 e9 d1 ca ff d6
+X 20a ffff 9b e1 e4 ae dd da f2 b7 ec c9 01 ce 06 11 e2 ef
+X 20b ffff cc cf d5 bf ed c8 ed e4 db d0 ef e7 c4 f6 b9 ac
+X 20c ffff e1 d9 f4 d4 cf d5 ad cc e1 e7 0c 07 b9 c4 b1 06
+X 20d ffff e3 fa cc 07 00 cc cc c7 3a bc e7 e0 14 0b e8 fe
+X 20e ffff a7 db 06 d3 ef da 08 d7 d8 eb ce fa dd d5 c8 fb
+X 20f ffff 0e ec bb eb c3 c4 dc b7 ce db e0 f8 dc c3 f4 fe
+E
+C syn_pool_4x4x32_k2s2_clamp
+D 0000000100000016a7000004020040400ab 0
+M 0 6e 7e 02 a0 62 5f 80 40 80 cf 3e bb 10 bc 4f 7c
+M 1 24 80 6f 80 0a 91 5b 94 cf fb 80 b2 75 05 80 b7
+M 2 9e 8d 74 0a 2e ff 80 6d 17 8d 52 80 80 38 f9 80
+M 3 6b 72 64 89 38 fe c1 89 9b 80 07 80 74 ed 62 80
+M 4 b5 b5 80 43 80 77 80 80 72 80 44 f6 80 e2 45 05
+M 5 20 80 80 80 9f 80 18 80 86 80 02 21 f3 fd 80 09
+M 6 f9 80 80 88 d7 6b 84 80 d5 80 9b a9 80 80 80 80
+M 7 ec a7 e8 80 6e 03 88 dc 80 34 ba 80 12 79 74 e0
+M 8 80 00 8a 80 55 c4 92 80 80 9f 3d fd ec 31 d1 80
+M 9 9a 1e d2 80 80 99 9a 80 60 de 68 ef 80 c2 cb 6e
+M a 80 fe a0 8f 2b 28 f6 f6 b6 ef 45 80 84 80 c2 39
+M b d7 48 be 24 80 80 80 ee c6 8f c3 eb 96 e7 55 f8
+M c 80 05 80 26 1c 80 80 53 5d aa a7 86 80 52 0c 38
+M d 9b e8 80 9a 80 32 59 18 7d 59 98 08 80 a4 80 0d
+M e 80 80 80 f0 f7 65 ca 1e 80 50 80 80 57 18 80 f7
+M f 8b be 1c d6 20 97 7f 7f 80 7b d2 67 b3 80 6a 80
+M 10 9f df 80 79 3d ff 80 e0 cd 80 51 80 62 f3 80 31
+M 11 80 af 80 b2 a1 98 80 fd bd 9e 80 2a 7b e1 b9 63
+M 12 70 80 6c a7 81 c8 80 cc 80 b4 99 80 e4 80 78 80
+M 13 d6 29 80 cc a2 69 44 73 80 80 00 48 96 80 1c 1f
+M 14 1b 2b 2c 50 35 32 00 8d 86 18 80 31 e6 80 80 80
+M 15 4a f8 80 99 97 80 90 b2 80 bc 41 c7 80 38 43 19
+M 16 54 80 24 e0 d3 a3 9d 5b ce 80 a9 fb 80 80 15 80
+M 17 a0 80 3d df 63 7a 80 0c 94 7a bd 80 80 ab 46 22
+M 18 98 a4 49 0c 61 80 97 27 80 14 74 93 cb 80 80 e7
+M 19 30 80 b9 80 cd db 0f eb 3b 80 80 a5 41 80 2a 73
+M 1a 80 d9 80 80 5b 45 ef c6 bb 72 97 7d 51 ba ff 2b
+M 1b ff 2e 58 44 2e bc bb 80 89 80 80 80 68 80 80 80
+M 1c 0b 65 ee 80 b0 7d 80 80 80 80 80 80 80 2d 56 de
+M 1d 61 80 80 72 bb 80 80 15 80 80 df 76 4d 80 60 c2
+M 1e 80 d7 80 97 53 80 53 80 80 80 80 64 fe fd 80 80
+M 1f dc 71 80 a9 80 30 80 33 dd 80 21 7c 80 9b 80 b5
+X 40 ffff c3 02 e8 ae 44 13 a2 09 b3 ba 45 ae c0 e9 f7 ed
+X 41 ffff 00 16 19 ab d0 aa cd a3 e4 ba ec c3 00 e7 01 e7
+X 42 ffff ab ae 9c f8 da 32 9c dc 09 be c1 a9 b6 f3 d4 ed
+X 43 ffff cc b3 c1 9c eb d3 1e fd c1 22 c9 04 ce e6 f7 dd
+X 44 ffff ca b7 ed eb 1f e3 a1 e6 a2 ee fd c4 19 ab de f1
+X 45 ffff e1 e1 c4 d0 cf e6 e3 f7 c0 9c a0 e6 2f 9c e0 1d
+X 46 ffff fe fa ef d2 03 f4 dc ba 9c a6 9c 04 b9 ca db 9c
+X 47 ffff 0a da af e5 cd ea 9c 02 9c cd ff 0e b3 bf 1a ec
+E
+C syn_pool_5x5x16_k3s1
+D 000000004002001fe00000020100505007f 0
+M 80 63 de b2 1c e2 bb 60 80 b1 80 80 ab 7e 80 4e 80
+M 81 66 b3 30 80 f3 96 dd 80 46 55 95 80 71 34 e8 f0
+M 82 38 bd 80 3b ed 80 80 fc ce 80 80 2f 36 58 99 15
+M 83 80 85 e4 41 80 80 03 d3 4d 67 45 80 43 80 df 2b
+M 84 bc 35 18 39 80 80 51 80 ba 80 0b e6 99 f0 80 77
+M 85 6e 17 80 80 80 90 24 e9 80 c7 80 80 71 80 eb 74
+M 86 29 80 b3 d9 b1 e6 13 80 01 82 3d ba 1a c5 3d 6e
+M 87 80 f8 24 00 d5 1f 26 5c 26 80 d2 1b 80 8b 25 12
+M 88 80 bc 7f cd 31 80 e5 c1 ff 74 ec 03 80 80 62 80
+M 89 90 80 da 64 11 23 ee 80 75 3d 88 71 d3 5d d9 21
+M 8a ef 80 df 17 36 f8 80 82 80 11 6e 97 d3 b9 4f 80
+M 8b 3a 79 ca e0 14 bd 80 75 4b 8b 9d 80 10 80 80 7a
+M 8c 1d 80 c7 80 82 9f a3 80 e6 80 80 51 80 80 80 80
+M 8d 80 8f 85 91 52 80 9a 9f 04 5e fa bc 80 88 94 ea
+M 8e 80 b3 80 80 91 7f 80 80 1a d2 db 5c 80 08 14 80
+M 8f 80 91 80 b1 3b 65 80 28 80 58 36 62 ef 20 17 34
+M 90 4a cf 80 db 51 91 cd 80 80 5e 9c 1c 30 b3 80 80
+M 91 4b 96 41 80 cd 22 60 0c 80 80 28 13 53 01 f8 fd
+M 92 02 12 22 66 8f 80 df 80 79 80 0c 80 80 80 f9 80
+M 93 46 94 d1 80 80 80 08 80 2b 05 73 2e a1 df 80 80
+M 94 21 20 80 80 7e f2 da 80 83 fe 80 c7 fb d5 39 a3
+M 95 b2 92 19 c6 e8 80 80 1b 35 80 da 80 05 00 80 80
+M 96 e7 fb 80 80 80 80 88 dc 80 80 17 e7 d6 80 0d d3
+M 97 d4 d0 80 a3 ae 9d ad 80 49 c9 80 8f 80 b9 80 5f
+M 98 54 94 59 2d d5 a3 80 b0 89 80 a0 f2 28 80 27 14
+X 10 ffff 27 d1 cc da d8 bf dc cd e7 b1 be ca 10 bb ef ff
+X 11 ffff e7 be e4 d7 e3 aa ce d5 15 e7 d3 d8 e6 b6 dc 02
+X 12 ffff ae b7 dd f1 d3 c4 d6 ba 0d ec d3 10 b6 ce d5 ed
+X 13 ffff 0d c7 c8 c3 e8 e4 da e2 c3 ca e6 ec fc b5 e8 03
+X 14 ffff f4 cd ec d1 ec bb e1 ce fb ce e0 e6 cc 9e dd e0
+X 15 ffff ce b0 f1 cc d1 d6 e3 b3 16 e1 eb 15 a4 c3 e3 bc
+X 16 ffff 02 ca c1 b3 01 d2 b0 d9 b6 d0 e2 e8 f7 c4 d9 cb
+X 17 ffff fc d1 c9 bc da a1 b9 ca f7 bb d1 cd d3 a9 ad d7
+X 18 ffff f9 b5 d1 b3 b2 b9 bf a3 f1 b9 e9 f4 b7 af d0 cc
+E
+END

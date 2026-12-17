@@ -1,0 +1,131 @@
+Flow report for de10_npu
+Fri Nov 20 22:14:26 2026
+Quartus Prime Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Flow Summary
+  3. Flow Settings
+  4. Flow Non-Default Global Settings
+  5. Flow Elapsed Time
+  6. Flow OS Summary
+  7. Flow Log
+  8. Flow Messages
+  9. Flow Suppressed Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2025  Altera Corporation. All rights reserved.
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, the Altera Quartus Prime License Agreement,
+the Altera IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Altera and sold by Altera or its authorized distributors.  Please
+refer to the Altera Software License Subscription Agreements 
+on the Quartus Prime software download page.
+
+
+
++-----------------------------------------------------------------------------------+
+; Flow Summary                                                                      ;
++---------------------------------+-------------------------------------------------+
+; Flow Status                     ; Successful - Fri Nov 20 22:13:11 2026           ;
+; Quartus Prime Version           ; 25.1std.0 Build 1129 10/21/2025 SC Lite Edition ;
+; Revision Name                   ; de10_npu                                        ;
+; Top-level Entity Name           ; de10_npu_top                                    ;
+; Family                          ; Cyclone V                                       ;
+; Device                          ; 5CSXFC6D6F31C6                                  ;
+; Timing Models                   ; Final                                           ;
+; Logic utilization (in ALMs)     ; 40,912 / 41,910 ( 98 % )                        ;
+; Total registers                 ; 21339                                           ;
+; Total pins                      ; 57 / 499 ( 11 % )                               ;
+; Total virtual pins              ; 0                                               ;
+; Total block memory bits         ; 3,041,024 / 5,662,720 ( 54 % )                  ;
+; Total DSP Blocks                ; 96 / 112 ( 86 % )                               ;
+; Total HSSI RX PCSs              ; 0 / 9 ( 0 % )                                   ;
+; Total HSSI PMA RX Deserializers ; 0 / 9 ( 0 % )                                   ;
+; Total HSSI TX PCSs              ; 0 / 9 ( 0 % )                                   ;
+; Total HSSI PMA TX Serializers   ; 0 / 9 ( 0 % )                                   ;
+; Total PLLs                      ; 1 / 15 ( 7 % )                                  ;
+; Total DLLs                      ; 0 / 4 ( 0 % )                                   ;
++---------------------------------+-------------------------------------------------+
+
+
++-----------------------------------------+
+; Flow Settings                           ;
++-------------------+---------------------+
+; Option            ; Setting             ;
++-------------------+---------------------+
+; Start date & time ; 11/20/2026 21:47:21 ;
+; Main task         ; Compilation         ;
+; Revision Name     ; de10_npu            ;
++-------------------+---------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------+
+; Flow Non-Default Global Settings                                                                                                        ;
++---------------------------------+------------------------------------------------------------+---------------+-------------+------------+
+; Assignment Name                 ; Value                                                      ; Default Value ; Entity Name ; Section Id ;
++---------------------------------+------------------------------------------------------------+---------------+-------------+------------+
+; AUTO_SHIFT_REGISTER_RECOGNITION ; Off                                                        ; Auto          ; --          ; --         ;
+; COMPILER_SIGNATURE_ID           ; 176429208846675.179518604110388                            ; --            ; --          ; --         ;
+; MISC_FILE                       ; jtag_sys/synthesis/../jtag_sys.cmp                         ; --            ; --          ; --         ;
+; MISC_FILE                       ; jtag_sys/synthesis/../../jtag_sys.qsys                     ; --            ; --          ; --         ;
+; NUM_PARALLEL_PROCESSORS         ; All                                                        ; --            ; --          ; --         ;
+; PROJECT_OUTPUT_DIRECTORY        ; output_files                                               ; --            ; --          ; --         ;
+; SLD_FILE                        ; jtag_sys/synthesis/jtag_sys.debuginfo                      ; --            ; --          ; --         ;
+; SLD_INFO                        ; QSYS_NAME jtag_sys HAS_SOPCINFO 1 GENERATION_ID 1795185837 ; --            ; jtag_sys    ; --         ;
+; SOPCINFO_FILE                   ; jtag_sys/synthesis/../../jtag_sys.sopcinfo                 ; --            ; --          ; --         ;
+; SYNTHESIS_ONLY_QIP              ; On                                                         ; --            ; --          ; --         ;
+; TOP_LEVEL_ENTITY                ; de10_npu_top                                               ; de10_npu      ; --          ; --         ;
+; VERILOG_MACRO                   ; NPU_FPGA=1                                                 ; --            ; --          ; --         ;
++---------------------------------+------------------------------------------------------------+---------------+-------------+------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Flow Elapsed Time                                                                                                        ;
++----------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Module Name          ; Elapsed Time ; Average Processors Used ; Peak Virtual Memory ; Total CPU Time (on all processors) ;
++----------------------+--------------+-------------------------+---------------------+------------------------------------+
+; Analysis & Synthesis ; 00:02:03     ; 2.2                     ; 6635 MB             ; 00:04:25                           ;
+; Fitter               ; 00:22:44     ; 1.5                     ; 9168 MB             ; 01:32:38                           ;
+; Assembler            ; 00:00:26     ; 1.0                     ; 5956 MB             ; 00:00:26                           ;
+; Timing Analyzer      ; 00:01:13     ; 4.5                     ; 7003 MB             ; 00:05:04                           ;
+; Total                ; 00:26:26     ; --                      ; --                  ; 01:42:33                           ;
++----------------------+--------------+-------------------------+---------------------+------------------------------------+
+
+
++------------------------------------------------------------------------------------+
+; Flow OS Summary                                                                    ;
++----------------------+------------------+------------+------------+----------------+
+; Module Name          ; Machine Hostname ; OS Name    ; OS Version ; Processor type ;
++----------------------+------------------+------------+------------+----------------+
+; Analysis & Synthesis ; ANNGUYEN         ; Windows 10 ; 10.0       ; x86_64         ;
+; Fitter               ; ANNGUYEN         ; Windows 10 ; 10.0       ; x86_64         ;
+; Assembler            ; ANNGUYEN         ; Windows 10 ; 10.0       ; x86_64         ;
+; Timing Analyzer      ; ANNGUYEN         ; Windows 10 ; 10.0       ; x86_64         ;
++----------------------+------------------+------------+------------+----------------+
+
+
+------------
+; Flow Log ;
+------------
+quartus_map --read_settings_files=on --write_settings_files=off de10_npu -c de10_npu
+quartus_fit --read_settings_files=off --write_settings_files=off de10_npu -c de10_npu
+quartus_asm --read_settings_files=off --write_settings_files=off de10_npu -c de10_npu
+quartus_sta de10_npu -c de10_npu
+
+
+

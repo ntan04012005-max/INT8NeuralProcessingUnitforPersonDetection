@@ -1,0 +1,17 @@
+	component jtag_sys is
+		port (
+			clk_clk           : in  std_logic                     := 'X';             -- clk
+			npu_waitrequest   : in  std_logic                     := 'X';             -- waitrequest
+			npu_readdata      : in  std_logic_vector(31 downto 0) := (others => 'X'); -- readdata
+			npu_readdatavalid : in  std_logic                     := 'X';             -- readdatavalid
+			npu_burstcount    : out std_logic_vector(0 downto 0);                     -- burstcount
+			npu_writedata     : out std_logic_vector(31 downto 0);                    -- writedata
+			npu_address       : out std_logic_vector(22 downto 0);                    -- address
+			npu_write         : out std_logic;                                        -- write
+			npu_read          : out std_logic;                                        -- read
+			npu_byteenable    : out std_logic_vector(3 downto 0);                     -- byteenable
+			npu_debugaccess   : out std_logic;                                        -- debugaccess
+			reset_reset_n     : in  std_logic                     := 'X'              -- reset_n
+		);
+	end component jtag_sys;
+

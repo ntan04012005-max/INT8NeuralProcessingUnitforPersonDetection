@@ -1,0 +1,22 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\results\logs\01_tb_mac_unit.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\v1.wlf} tb_mac_unit 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.tb_mac_unit
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.mac_unit
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.Partial_Products
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.Partial_Products_Adder
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.Booth_Encoder
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.brentkung_adder
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.dot_cell
+# ** Warning: (vsim-3017) C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/MAC-array/tb_mac_unit.sv(42): [TFMPC] - Too few port connections. Expected 13, found 11.
+# 
+#         Region: /tb_mac_unit/dut
+# ** Warning: (vsim-3722) C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/MAC-array/tb_mac_unit.sv(42): [TFMPC] - Missing connection for port 'in_zp'.
+# 
+# ** Warning: (vsim-3722) C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/MAC-array/tb_mac_unit.sv(42): [TFMPC] - Missing connection for port 'byp_out'.
+# 
+# run -all 
+# exhaustive 256 x 256 products done (83464 checks, 0 errors so far)
+# tb_mac_unit KT_DEPTH=4 PIPE_MUL=1 ZERO_GATE=1: 96002 product checks, 96003 isolation checks
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/MAC-array/tb_mac_unit.sv(169)
+#    Time: 960140 ns  Iteration: 1  Instance: /tb_mac_unit

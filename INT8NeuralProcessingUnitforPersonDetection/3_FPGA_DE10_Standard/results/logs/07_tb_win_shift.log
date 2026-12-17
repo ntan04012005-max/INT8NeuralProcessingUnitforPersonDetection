@@ -1,0 +1,24 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\results\logs\07_tb_win_shift.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\v7.wlf} tb_win_shift 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.npu_if_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.tb_win_shift
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.win_shift
+# run -all 
+#   ca: syn_dw_9x9x37_s2
+#   ca: syn_dw_6x6x10_s1
+#   ca: syn_dw_7x5x20_s1
+#   ca: syn_dw_8x8x16_s2
+#   ca: syn_dw_1x1x16_s1
+#   ca: vww_dw_48x48x8_s1
+#   ca: vww_dw_48x48x16_s2
+#   ca: vww_dw_24x24x32_s1
+#   ca: vww_dw_24x24x32_s2
+#   ca: vww_dw_12x12x64_s1
+#   ca: vww_dw_12x12x64_s2
+#   ca: vww_dw_6x6x128_s1
+#   ca: vww_dw_6x6x128_s2
+#   ca: vww_dw_3x3x256_s1
+# tb_win_shift: 5742 beat che do B, 150 beat che do A chen giua, 7637 lan so, 1895 chu ky stall
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/tb_win_shift.sv(152)
+#    Time: 77906 ns  Iteration: 0  Instance: /tb_win_shift

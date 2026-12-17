@@ -1,0 +1,38 @@
+# vsim -do {run -all; quit -f} -l tb.log -lib work -c tb_npu_avalon 
+# Loading sv_std.std
+# Loading work.tb_npu_avalon
+# Loading work.npu_avalon
+# Loading work.npu_if_pkg
+# Loading work.npu_top
+# Loading work.npu_ctrl_pkg
+# Loading work.npu_ctrl
+# Loading work.layer_ctrl
+# Loading work.act_sram
+# Loading work.ram_1r1w
+# Loading work.line_buffer
+# Loading work.addr_gen
+# Loading work.loader
+# Loading work.writeback
+# Loading work.pool_unit
+# Loading work.npu_datapath
+# Loading work.win_shift
+# Loading work.mac_core
+# Loading work.act_dist
+# Loading work.pe_array
+# Loading work.epilogue
+# Loading work.ob_fifo
+# Loading work.mac_unit
+# Loading work.col_adder_tree
+# Loading work.brentkung_adder
+# run -all 
+# ID = 4e505531 (mong doi 4e505531)
+# Da ghi 70593 tu 32 bit qua cong Avalon
+# CYCLES   = 137814
+# CHK_SUM  = 10fc9c65  (mong doi 10fc9c65)
+# CHK_ADDR = fb6adb21  (mong doi fb6adb21)
+# NBYTES   = 231810  (mong doi 231810)
+# LOGITS   = (108, -115)  (mong doi (108, -115)) -> KHONG CO NGUOI
+# SRAM[0xFFF0] = 80808d6c
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/kit_top/tb_npu_avalon.sv(89)
+#    Time: 11160840 ns  Iteration: 1  Instance: /tb_npu_avalon

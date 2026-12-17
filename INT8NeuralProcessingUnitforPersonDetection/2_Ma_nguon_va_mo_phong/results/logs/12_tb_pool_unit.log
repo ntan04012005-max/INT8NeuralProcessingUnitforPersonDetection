@@ -1,0 +1,16 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\results\logs\12_tb_pool_unit.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\v12.wlf} tb_pool_unit 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.npu_ctrl_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.npu_if_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.tb_pool_unit
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.act_sram
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.ram_1r1w
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_tong_hop\sim_work\work_real.pool_unit
+# run -all 
+#   ca 1: vww_avgpool_3x3x256 xong
+#   ca 2: syn_pool_4x4x32_k2s2_clamp xong
+#   ca 3: syn_pool_5x5x16_k3s1 xong
+# tb_pool_unit: 3 ca, 528 gia tri da so
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_tong_hop/npu_ctrl_ref/tb_pool_unit.sv(73)
+#    Time: 8090 ns  Iteration: 1  Instance: /tb_pool_unit

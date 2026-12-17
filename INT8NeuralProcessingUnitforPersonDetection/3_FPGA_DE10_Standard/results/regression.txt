@@ -1,0 +1,13 @@
+1  tb_mac_unit[real]                                                     PASS   179 s
+2  tb_pe_array[fast]                                                     PASS    16 s
+3  tb_pe_array[fast]  -gBYPASS=1                                         PASS    17 s
+4  tb_mac_core[fast]                                                     PASS     2 s
+5  tb_mac_core[fast]  +VEC=pe_array_reference/vectors/vww_layers.txt     PASS    19 s
+6  tb_epilogue[real]                                                     PASS     8 s
+7  tb_win_shift[real]                                                    PASS     2 s
+8  tb_npu_datapath[fast]                                                    PASS    90 s
+9  tb_addr_gen[real]                                                     PASS     2 s
+10 tb_loader[real]                                                       PASS     1 s
+11 tb_writeback[real]                                                    PASS     1 s
+12 tb_pool_unit[real]                                                    PASS     1 s
+13 tb_npu_top[fast]                                                      PASS   134 s

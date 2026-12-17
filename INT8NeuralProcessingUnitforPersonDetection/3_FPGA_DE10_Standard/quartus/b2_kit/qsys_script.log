@@ -1,0 +1,32 @@
+2026.11.20.21:43:43 Info: Doing: <b>qsys-script --script=make_jtag_sys.tcl</b>
+2026.11.20.21:43:46 Info: create_system jtag_sys
+2026.11.20.21:43:47 Info: set_project_property DEVICE_FAMILY Cyclone V
+2026.11.20.21:43:47 Info: set_project_property DEVICE 5CSXFC6D6F31C6
+2026.11.20.21:43:47 Info: add_instance clk_0 clock_source 
+2026.11.20.21:43:47 Info: set_instance_parameter_value clk_0 clockFrequency 25000000.0
+2026.11.20.21:43:47 Info: set_instance_parameter_value clk_0 clockFrequencyKnown 1
+2026.11.20.21:43:47 Info: set_instance_parameter_value clk_0 resetSynchronousEdges DEASSERT
+2026.11.20.21:43:47 Info: add_instance master_0 altera_jtag_avalon_master 
+2026.11.20.21:43:50 Info: add_instance bridge_0 altera_avalon_mm_bridge 
+2026.11.20.21:43:50 Info: set_instance_parameter_value bridge_0 DATA_WIDTH 32
+2026.11.20.21:43:50 Info: set_instance_parameter_value bridge_0 SYMBOL_WIDTH 8
+2026.11.20.21:43:50 Info: set_instance_parameter_value bridge_0 ADDRESS_WIDTH 23
+2026.11.20.21:43:50 Info: set_instance_parameter_value bridge_0 USE_AUTO_ADDRESS_WIDTH 0
+2026.11.20.21:43:50 Info: set_instance_parameter_value bridge_0 ADDRESS_UNITS SYMBOLS
+2026.11.20.21:43:50 Info: set_instance_parameter_value bridge_0 MAX_BURST_SIZE 1
+2026.11.20.21:43:50 Info: set_instance_parameter_value bridge_0 MAX_PENDING_RESPONSES 4
+2026.11.20.21:43:50 Info: set_instance_parameter_value bridge_0 PIPELINE_COMMAND 1
+2026.11.20.21:43:50 Info: set_instance_parameter_value bridge_0 PIPELINE_RESPONSE 1
+2026.11.20.21:43:50 Info: add_connection clk_0.clk master_0.clk
+2026.11.20.21:43:50 Info: add_connection clk_0.clk bridge_0.clk
+2026.11.20.21:43:50 Info: add_connection clk_0.clk_reset master_0.clk_reset
+2026.11.20.21:43:50 Info: add_connection clk_0.clk_reset bridge_0.reset
+2026.11.20.21:43:50 Info: add_connection master_0.master bridge_0.s0
+2026.11.20.21:43:50 Info: set_connection_parameter_value master_0.master/bridge_0.s0 baseAddress 0x00000000
+2026.11.20.21:43:50 Info: add_interface clk clock sink
+2026.11.20.21:43:50 Info: set_interface_property clk EXPORT_OF clk_0.clk_in
+2026.11.20.21:43:50 Info: add_interface reset reset sink
+2026.11.20.21:43:50 Info: set_interface_property reset EXPORT_OF clk_0.clk_in_reset
+2026.11.20.21:43:50 Info: add_interface npu avalon start
+2026.11.20.21:43:50 Info: set_interface_property npu EXPORT_OF bridge_0.m0
+2026.11.20.21:43:50 Info: save_system jtag_sys.qsys

@@ -1,0 +1,15 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\results\logs\10_tb_loader.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\v10.wlf} tb_loader 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.npu_ctrl_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.npu_if_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.tb_loader
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_real.loader
+# run -all 
+#   conv1 K=27                 KT= 2 tile  0:   32 hang trong so + 16 lan tham so
+#   pw13 K=256, tile 15        KT=16 tile 15:  256 hang trong so + 16 lan tham so
+#   dw K=9, tile 3             KT= 1 tile  3:   16 hang trong so + 16 lan tham so
+#   fc K=256                   KT=16 tile  0:  256 hang trong so + 16 lan tham so
+# tb_loader: 560 lan ghi trong so, 64 lan ghi tham so
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/npu_ctrl_ref/tb_loader.sv(92)
+#    Time: 6390 ns  Iteration: 1  Instance: /tb_loader

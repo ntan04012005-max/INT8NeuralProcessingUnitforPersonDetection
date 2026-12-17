@@ -1,0 +1,17 @@
+# vsim -do {run -all; quit -f} -l {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\results\logs\03_tb_pe_array.log} -lib {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast} -c -wlfdeleteonquit -wlf {C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\v3.wlf} -gBYPASS=1 tb_pe_array 
+# Loading sv_std.std
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.npu_if_pkg
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.tb_pe_array
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.pe_array
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.mac_unit
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.col_adder_tree
+# Loading C:\Users\nguye\OneDrive\Desktop\DA2\U01_DA2_kit_DE10_Standard\sim_work\work_fast.brentkung_adder
+# run -all 
+# A. ca bien do rong cot xong (0 loi)
+# B. 4000 beat ngau nhien xong (0 loi)
+# C. 20 vong nap lai trong so xong (0 loi)
+# D. ca chan xong (0 loi)
+# tb_pe_array PIPE_MUL=1 ZERO_GATE=1 BYPASS=1: 8006 beat, 10911 lan so, tong cot tu -260096 den 262144
+# ALL TESTS PASSED
+# ** Note: $finish    : C:/Users/nguye/OneDrive/Desktop/DA2/U01_DA2_kit_DE10_Standard/MAC-array/tb_pe_array.sv(290)
+#    Time: 109160 ns  Iteration: 1  Instance: /tb_pe_array

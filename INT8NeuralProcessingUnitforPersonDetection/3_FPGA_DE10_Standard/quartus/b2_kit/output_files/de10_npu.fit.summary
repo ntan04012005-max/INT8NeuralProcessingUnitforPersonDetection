@@ -1,0 +1,20 @@
+Fitter Status : Successful - Fri Nov 20 22:12:22 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : de10_npu
+Top-level Entity Name : de10_npu_top
+Family : Cyclone V
+Device : 5CSXFC6D6F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 40,912 / 41,910 ( 98 % )
+Total registers : 21339
+Total pins : 57 / 499 ( 11 % )
+Total virtual pins : 0
+Total block memory bits : 3,041,024 / 5,662,720 ( 54 % )
+Total RAM Blocks : 390 / 553 ( 71 % )
+Total DSP Blocks : 96 / 112 ( 86 % )
+Total HSSI RX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA RX Deserializers : 0 / 9 ( 0 % )
+Total HSSI TX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA TX Serializers : 0 / 9 ( 0 % )
+Total PLLs : 1 / 15 ( 7 % )
+Total DLLs : 0 / 4 ( 0 % )

@@ -1,0 +1,20 @@
+Fitter Status : Successful - Fri Nov 20 21:31:45 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : npu_top_synth
+Top-level Entity Name : npu_top
+Family : Cyclone V
+Device : 5CSXFC6D6F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 40,239 / 41,910 ( 96 % )
+Total registers : 20368
+Total pins : 1 / 499 ( < 1 % )
+Total virtual pins : 228
+Total block memory bits : 3,040,512 / 5,662,720 ( 54 % )
+Total RAM Blocks : 389 / 553 ( 70 % )
+Total DSP Blocks : 93 / 112 ( 83 % )
+Total HSSI RX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA RX Deserializers : 0 / 9 ( 0 % )
+Total HSSI TX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA TX Serializers : 0 / 9 ( 0 % )
+Total PLLs : 0 / 15 ( 0 % )
+Total DLLs : 0 / 4 ( 0 % )
